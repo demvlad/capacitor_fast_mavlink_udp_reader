@@ -68,3 +68,51 @@ captures
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android
+android/.gradle
+android/.idea
+android/build/
+android/captured/
+android/local.properties
+*.iml
+*.hprof
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/.xcuserdata/
+ios/Podfile.lock
+ios/*.xcworkspace
+ios/*.xcodeproj/xcuserdata
+
+# Capacitor
+dist/
+www/
+.capacitor
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+
+# Build artifacts
+*.apk
+*.aar
+*.jar
+*.keystore

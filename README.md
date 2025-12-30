@@ -1,19 +1,15 @@
-# capacitor-fast-udp
+# Fast UDP Plugin for Capacitor
 
-Fast UDP Plugin
+Высокопроизводительный плагин для чтения MAVLink телеметрии по UDP с поддержкой фонового режима.
 
-## Install
+## Особенности
+- Высокая частота обновления (50-100+ Hz)
+- Foreground Service с уведомлениями
+- Динамическое обновление UI
+- Детальная статистика соединения
+- Оптимизирован для MAVLink протокола
+
+## Установка
 
 ```bash
-npm install capacitor-fast-udp
-npx cap sync
-```
-
-## API
-
-<docgen-index></docgen-index>
-
-<docgen-api>
-<!-- run docgen to generate docs from the source -->
-<!-- More info: https://github.com/ionic-team/capacitor-docgen -->
-</docgen-api>
+npm install fast-udp
